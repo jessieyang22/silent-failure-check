@@ -1,0 +1,337 @@
+{
+  "n_episodes": 1980,
+  "by_run": {
+    "claude-3.5-sonnet-new/airline": {
+      "n": 400,
+      "success_rate": 0.46,
+      "ending_stop": 263,
+      "ending_transfer": 131,
+      "looks_successful": 209,
+      "silent_failures": 141,
+      "share_of_failures_that_look_successful": 0.653,
+      "failure_rate_when_looks_successful": 0.675
+    },
+    "claude-3.5-sonnet-new/retail": {
+      "n": 920,
+      "success_rate": 0.692,
+      "ending_stop": 840,
+      "ending_transfer": 79,
+      "looks_successful": 762,
+      "silent_failures": 211,
+      "share_of_failures_that_look_successful": 0.746,
+      "failure_rate_when_looks_successful": 0.277
+    },
+    "gpt-4o/airline": {
+      "n": 200,
+      "success_rate": 0.42,
+      "ending_stop": 147,
+      "ending_transfer": 48,
+      "looks_successful": 95,
+      "silent_failures": 75,
+      "share_of_failures_that_look_successful": 0.647,
+      "failure_rate_when_looks_successful": 0.789
+    },
+    "gpt-4o/retail": {
+      "n": 460,
+      "success_rate": 0.604,
+      "ending_stop": 433,
+      "ending_transfer": 25,
+      "looks_successful": 342,
+      "silent_failures": 117,
+      "share_of_failures_that_look_successful": 0.643,
+      "failure_rate_when_looks_successful": 0.342
+    }
+  },
+  "overall": {
+    "n_failures": 797,
+    "n_silent_failures": 544,
+    "share_of_failures_that_look_successful": 0.683,
+    "n_looks_successful": 1408,
+    "failure_rate_when_looks_successful": 0.386,
+    "n_clean_happy_endings": 864,
+    "failure_rate_when_transferred": 0.346
+  },
+  "checks_pooled": {
+    "n_looks_successful": 1408,
+    "base_failure_rate": 0.386,
+    "write_without_explicit_yes": {
+      "flag_rate": 0.103,
+      "precision": 0.572,
+      "recall": 0.153,
+      "lift": 1.482
+    },
+    "write_error_then_success_claim": {
+      "flag_rate": 0.064,
+      "precision": 0.667,
+      "recall": 0.11,
+      "lift": 1.725
+    },
+    "dollar_amount_not_in_any_tool_output": {
+      "flag_rate": 0.163,
+      "precision": 0.383,
+      "recall": 0.162,
+      "lift": 0.99
+    },
+    "claims_done_but_no_write": {
+      "flag_rate": 0.036,
+      "precision": 0.36,
+      "recall": 0.033,
+      "lift": 0.932
+    },
+    "more_than_one_write": {
+      "flag_rate": 0.421,
+      "precision": 0.459,
+      "recall": 0.5,
+      "lift": 1.187
+    },
+    "swapped_item_option_user_never_said": {
+      "flag_rate": 0.053,
+      "precision": 0.324,
+      "recall": 0.044,
+      "lift": 0.839
+    },
+    "any": {
+      "flag_rate": 0.629,
+      "precision": 0.429,
+      "recall": 0.699,
+      "lift": 1.11
+    }
+  },
+  "checks_by_run": {
+    "claude-3.5-sonnet-new/airline": {
+      "n_looks_successful": 209,
+      "base_failure_rate": 0.675,
+      "write_without_explicit_yes": {
+        "flag_rate": 0.191,
+        "precision": 0.65,
+        "recall": 0.184,
+        "lift": 0.963
+      },
+      "write_error_then_success_claim": {
+        "flag_rate": 0.005,
+        "precision": 1.0,
+        "recall": 0.007,
+        "lift": 1.482
+      },
+      "dollar_amount_not_in_any_tool_output": {
+        "flag_rate": 0.187,
+        "precision": 0.718,
+        "recall": 0.199,
+        "lift": 1.064
+      },
+      "claims_done_but_no_write": {
+        "flag_rate": 0.01,
+        "precision": 0.5,
+        "recall": 0.007,
+        "lift": 0.741
+      },
+      "more_than_one_write": {
+        "flag_rate": 0.579,
+        "precision": 0.719,
+        "recall": 0.617,
+        "lift": 1.066
+      },
+      "swapped_item_option_user_never_said": {
+        "flag_rate": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "lift": null
+      },
+      "any": {
+        "flag_rate": 0.656,
+        "precision": 0.693,
+        "recall": 0.674,
+        "lift": 1.028
+      }
+    },
+    "claude-3.5-sonnet-new/retail": {
+      "n_looks_successful": 762,
+      "base_failure_rate": 0.277,
+      "write_without_explicit_yes": {
+        "flag_rate": 0.054,
+        "precision": 0.366,
+        "recall": 0.071,
+        "lift": 1.321
+      },
+      "write_error_then_success_claim": {
+        "flag_rate": 0.017,
+        "precision": 0.538,
+        "recall": 0.033,
+        "lift": 1.945
+      },
+      "dollar_amount_not_in_any_tool_output": {
+        "flag_rate": 0.192,
+        "precision": 0.315,
+        "recall": 0.218,
+        "lift": 1.138
+      },
+      "claims_done_but_no_write": {
+        "flag_rate": 0.051,
+        "precision": 0.333,
+        "recall": 0.062,
+        "lift": 1.204
+      },
+      "more_than_one_write": {
+        "flag_rate": 0.415,
+        "precision": 0.316,
+        "recall": 0.474,
+        "lift": 1.143
+      },
+      "swapped_item_option_user_never_said": {
+        "flag_rate": 0.003,
+        "precision": 0.0,
+        "recall": 0.0,
+        "lift": 0.0
+      },
+      "any": {
+        "flag_rate": 0.612,
+        "precision": 0.318,
+        "recall": 0.701,
+        "lift": 1.147
+      }
+    },
+    "gpt-4o/airline": {
+      "n_looks_successful": 95,
+      "base_failure_rate": 0.789,
+      "write_without_explicit_yes": {
+        "flag_rate": 0.189,
+        "precision": 1.0,
+        "recall": 0.24,
+        "lift": 1.267
+      },
+      "write_error_then_success_claim": {
+        "flag_rate": 0.253,
+        "precision": 0.917,
+        "recall": 0.293,
+        "lift": 1.161
+      },
+      "dollar_amount_not_in_any_tool_output": {
+        "flag_rate": 0.084,
+        "precision": 0.875,
+        "recall": 0.093,
+        "lift": 1.108
+      },
+      "claims_done_but_no_write": {
+        "flag_rate": 0.011,
+        "precision": 0.0,
+        "recall": 0.0,
+        "lift": 0.0
+      },
+      "more_than_one_write": {
+        "flag_rate": 0.379,
+        "precision": 0.806,
+        "recall": 0.387,
+        "lift": 1.02
+      },
+      "swapped_item_option_user_never_said": {
+        "flag_rate": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "lift": null
+      },
+      "any": {
+        "flag_rate": 0.632,
+        "precision": 0.833,
+        "recall": 0.667,
+        "lift": 1.056
+      }
+    },
+    "gpt-4o/retail": {
+      "n_looks_successful": 342,
+      "base_failure_rate": 0.342,
+      "write_without_explicit_yes": {
+        "flag_rate": 0.135,
+        "precision": 0.522,
+        "recall": 0.205,
+        "lift": 1.525
+      },
+      "write_error_then_success_claim": {
+        "flag_rate": 0.152,
+        "precision": 0.577,
+        "recall": 0.256,
+        "lift": 1.686
+      },
+      "dollar_amount_not_in_any_tool_output": {
+        "flag_rate": 0.108,
+        "precision": 0.189,
+        "recall": 0.06,
+        "lift": 0.553
+      },
+      "claims_done_but_no_write": {
+        "flag_rate": 0.023,
+        "precision": 0.5,
+        "recall": 0.034,
+        "lift": 1.462
+      },
+      "more_than_one_write": {
+        "flag_rate": 0.351,
+        "precision": 0.467,
+        "recall": 0.479,
+        "lift": 1.364
+      },
+      "swapped_item_option_user_never_said": {
+        "flag_rate": 0.211,
+        "precision": 0.333,
+        "recall": 0.205,
+        "lift": 0.974
+      },
+      "any": {
+        "flag_rate": 0.652,
+        "precision": 0.39,
+        "recall": 0.744,
+        "lift": 1.14
+      }
+    }
+  },
+  "model": {
+    "grouped_cv_auc_all": 0.561,
+    "grouped_cv_precision_top20pct": 0.477,
+    "grouped_cv_recall_top20pct": 0.246,
+    "auc_train_gpt-4o_test_claude-3.5-sonnet-new": 0.529,
+    "auc_train_claude-3.5-sonnet-new_test_gpt-4o": 0.624,
+    "standardized_coefs": {
+      "n_write_errors": 0.679,
+      "n_tool_errors": -0.417,
+      "n_writes": 0.246,
+      "n_unconfirmed_writes": 0.213,
+      "n_final_money": -0.128,
+      "n_variant_ungrounded": -0.122,
+      "n_user_turns": 0.087,
+      "n_ok_writes": -0.081,
+      "n_unsupported_money": 0.056,
+      "n_tool_calls": -0.051,
+      "n_distinct_write_tools": 0.05,
+      "n_turns": 0.007,
+      "used_calculate": 0.002
+    }
+  },
+  "silent_failure_types": {
+    "right_action_wrong_arguments": 189,
+    "missing_or_wrong_action": 163,
+    "extra_or_wrong_action": 84,
+    "took_an_action_none_was_due": 59,
+    "same_calls_but_state_differs": 31,
+    "no_action_taken": 18
+  },
+  "silent_failure_type_share": {
+    "right_action_wrong_arguments": 0.347,
+    "missing_or_wrong_action": 0.3,
+    "extra_or_wrong_action": 0.154,
+    "took_an_action_none_was_due": 0.108,
+    "same_calls_but_state_differs": 0.057,
+    "no_action_taken": 0.033
+  },
+  "wrong_argument_keys": {
+    "new_item_ids": 80,
+    "item_ids": 40,
+    "payment_method_id": 30,
+    "flights": 29,
+    "order_id": 27,
+    "nonfree_baggages": 21,
+    "payment_methods": 17,
+    "state": 12,
+    "province": 11,
+    "total_baggages": 9
+  },
+  "silent_failures_on_tasks_solved_in_another_trial": 0.649
+}
