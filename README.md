@@ -4,7 +4,7 @@ How often does a customer-service agent say "done," get a "thanks!" from the use
 
 ## Why this exists
 
-[Agnost AI](https://agnost.ai) (YC Summer 2026, San Francisco) monitors production AI agents. Its [YC page](https://www.ycombinator.com/companies/agnost-ai) says it finds failures that dashboards miss, "such as wrong answers that look like successes," and lets teams write evals in plain language that judge every production conversation. In production nobody hands you a grader, so the question I wanted to answer is how big that "looks like a success" bucket is, and how far cheap trace-only checks get before you need a smarter judge.
+[Agnost AI](https://agnost.ai) (YC Summer 2026, San Francisco) monitors production AI agents. Its [YC page](https://www.ycombinator.com/companies/agnost-ai) says it finds failures that dashboards miss, like wrong answers that look like successes, and lets teams write evals in plain language that judge every production conversation. In production nobody hands you a grader, so the question I wanted to answer is how big that "looks like a success" bucket is, and how far cheap trace-only checks get before you need a smarter judge.
 
 tau-bench is a good place to test it because every conversation comes with a ground-truth grade. The grader compares the final database to the right one, so a run fails even if the agent sounds sure of itself.
 
